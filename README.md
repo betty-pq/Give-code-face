@@ -16,7 +16,7 @@ How to run main.py.
      Open `main.py` in the editor and click **Run**.
 4. Follow the prompts in the terminal/shell to enter the scores for the three courses.
 
-Link to your live app: https://three-score-grade-checker.lovable.app
+Link to live app: https://three-score-grade-checker.lovable.app
 
 A test table with five inputs and the output from the app side by side.
 
