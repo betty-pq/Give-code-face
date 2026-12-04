@@ -10,7 +10,15 @@ How to run main.py.
 
 Link to live app: https://three-score-grade-checker.lovable.app
 
-A test table with five inputs and the output from the app side by side.
+## Test Results (Python vs. Live App)
+
+| Test # | Input Type | Test Inputs (3 Course Scores) | `main.py` Output | Web App Output | Do they Match? |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| 1 | Normal | `75, 82, 68` | Grades: B, A, B; Avg: 75.0; Overall: Pass | Grades: B, A, B; Avg: 75.0; Overall: Pass | Yes |
+| 2 | Normal | `40, 45.3, 38` | Grades: F, F, F; Avg: 41.1; Overall: Fail | Grades: F, F, F; Avg: 41.1; Overall: Fail | Yes |
+| 3 | Boundary | `50, 50, 50` | Grades: C, C, C; Avg: 50.0; Overall: Pass | Grades: C, C, C; Avg: 50.0; Overall: Pass | Yes |
+| 4 | Boundary | `90, 80, 49` | Grades: A, B, F; Avg: 73.0; Overall: Pass | Grades: A, B, F; Avg: 73.0; Overall: Pass | Yes |
+| 5 | Bad input | `-5, 70, 80` | Invalid score entered. Please crosscheck your scores. | Invalid score entered. Please crosscheck your scores. | Yes |
 
 Part 3 Reflection
 1. Kept vs. changed: Most logic—inputs, conditions, and checks—remains recognizable, while the interface changed from terminal text to a colourful, interactive web app.
