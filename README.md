@@ -27,4 +27,4 @@ Part 3 Reflection
 4. Users & changes needed: University students could use it, though I would make subject names flexible and adjust progression verdict rules to fit different university policies.
    
 Optional challenge:
-Yes the app still worked. Switching to PyScript worked with a brief initial "Loading Python…" load time.
+Yes the app still worked. 
