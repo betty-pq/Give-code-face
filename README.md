@@ -4,20 +4,16 @@ CS 111 Assignment: Give Your Code a Face -Betty Quansah
 Betty Paintsiwah Quansah, Cohort A, Grade Checker
 
 How to run main.py.
-1. Make sure **Python 3** is installed on your computer.
-2. Open the project folder (or download/clone the repository) so you are in the directory containing `main.py`.
-3. Run the program using one of the following methods:
-   - **Terminal / Command Prompt:**
-     ```bash
-     python main.py
-     ```
-     *(On macOS or Linux, you may need to use `python3 main.py`.)*
-   - **Code Editor (such as Thonny):**
-     Open `main.py` in the editor and click **Run**.
-4. Follow the prompts in the terminal/shell to enter the scores for the three courses.
+   1.Open `main.py` in Python (for example, in Thonny) or in your terminal.
+   2. Run the file (`python main.py` in terminal, or press **Run** in your editor).
+   3. Type in the three course scores when asked.
 
 Link to live app: https://three-score-grade-checker.lovable.app
 
 A test table with five inputs and the output from the app side by side.
 
-Your answers to the Part 3 reflection questions.
+Part 3 Reflection
+1. Kept vs. changed: Most logic—inputs, conditions, and checks—remains recognizable, while the interface changed from terminal text to a colourful, interactive web app.
+2. Differences: The app never gave a different answer from my Python code during testing.
+3. AI extras: The AI picked green and white colours unprompted, which was neither wrong nor unnecessary.
+4. Users & changes needed: University students could use it, though I would make subject names flexible and adjust progression verdict rules to fit different university policies.
