@@ -4,8 +4,8 @@ CS 111 Assignment: Give Your Code a Face -Betty Quansah
 Betty Paintsiwah Quansah, Cohort A, Grade Checker
 
 How to run main.py.
-   1.Open `main.py` in Python (for example, in Thonny) or in your terminal.
-   2. Run the file (`python main.py` in terminal, or press **Run** in your editor).
+   1.Open main.py in Python (for example, in Thonny) or in your terminal.
+   2. Run the file (pythin main.py in terminal, or press **Run** in your editor).
    3. Type in the three course scores when asked.
 
 Link to live app: https://three-score-grade-checker.lovable.app
