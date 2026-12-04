@@ -17,3 +17,6 @@ Part 3 Reflection
 2. Differences: The app never gave a different answer from my Python code during testing.
 3. AI extras: The AI picked green and white colours unprompted, which was neither wrong nor unnecessary.
 4. Users & changes needed: University students could use it, though I would make subject names flexible and adjust progression verdict rules to fit different university policies.
+   
+Optional challenge:
+Yes the app still worked. Switching to PyScript worked with a brief initial "Loading Python…" load time.
