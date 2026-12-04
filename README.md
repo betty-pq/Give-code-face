@@ -1,5 +1,6 @@
 # Give-code-face
 CS 111 Assignment: Give Your Code a Face -Betty Quansah
+
 Betty Paintsiwah Quansah, Cohort A, Grade Checker
 
 How to run main.py.
